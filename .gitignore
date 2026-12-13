@@ -2,4 +2,5 @@
 preprocessed_images/
 ODIR-5K/
 plan.md
+plan_CNN.md
 notebooks/test_extraction.ipynb
